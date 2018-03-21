@@ -21,7 +21,7 @@ protocol=namecheap
 server=dynamicdns.park-your-domain.com
 ## Your Domain name
 login=dwim.space
-password='fcf4419dbbea412e9c4fc881e8449bf5'
+password='XXXXXXXXXXXXXX'
 ssl=yes
 ## this was the tricky part for me to figure out
 ## I was embarrassed with myself when I learned how easy it was
