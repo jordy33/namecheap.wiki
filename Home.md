@@ -38,3 +38,7 @@ To check status
 ```
 systemctl status ddclient.service
 ```
+Update
+```
+https://dynamicdns.park-your-domain.com/update?host=c4neza&domain=dwim.space&password=XXXXXXX&ip=187.217.96.44
+```
